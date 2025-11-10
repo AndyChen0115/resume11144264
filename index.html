@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>陳俊宇 - 個人網站</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1 class="logo">陳俊宇的個人網站</h1>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#basic-info">個人基本資訊</a></li>
+            <li><a href="#skills">個人專業與技能</a></li>
+            <li><a href="#experience">專案經歷</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- 個人基本資訊 -->
+        <section id="basic-info">
+            <div class="container">
+                <h2>個人基本資訊</h2>
+                <div class="profile-wrapper">
+                    <div class="profile-photo">
+                        <img src="image/junyu.jpg" alt="陳俊宇個人照片">
+                    </div>
+                    
+                    <div class="content profile-info">
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <h3>姓名</h3>
+                                <p>陳俊宇</p>
+                            </div>
+                            <div class="info-item">
+                                <h3>聯絡資訊</h3>
+                                <div class="social-icons">
+                                    <a class="social-icon" href="https://www.instagram.com/c.y_0115/" target="_blank" rel="noopener">
+                                        <img src="image/instagram.png" alt="Instagram">
+                                    </a>
+                                    <a class="social-icon" href="https://www.facebook.com/chen.jun.yu.188405" target="_blank" rel="noopener">
+                                        <img src="image/facebook.png" alt="Facebook">
+                                    </a>
+                                    <a class="social-icon" href="mailto:050dkj@gmail.com">
+                                        <img src="image/mail.png" alt="Email">
+                                    </a>
+                                    <a class="social-icon" href="https://line.me/ti/p/8FZ4C_KZGB" target="_blank" rel="noopener">
+                                        <img src="image/line.png" alt="Line">
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <h3>學歷</h3>
+                                <p>中原大學 資管系</p>
+                            </div>
+                            <div class="info-item">
+                                <h3>居住地</h3>
+                                <p>台灣 桃園市 中壢區</p>
+                            </div>
+                        </div>
+                        
+                        <div class="intro-section">
+                            <h3>自我介紹</h3>
+                            <p>大家好，我來自新竹南寮，是113-2轉學生。我的MBTI是ENFP快樂小狗，善於交友、活潑有趣，課餘時間愛好是打麻將、聽音樂，大三、大四有數次專案合作經驗，想邀請有共同興趣愛好的同學聯絡我，讓我們一起做有趣的期末專題吧。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 個人專業與技能 -->
+        <section id="skills">
+            <div class="container">
+                <h2>個人專業與技能</h2>
+                <div class="content skills-content">
+                    <div class="skill-bubbles">
+                        <div class="skill-circle" data-percent="85"><span>Python<br>85%</span></div>
+                        <div class="skill-circle" data-percent="45"><span>JavaScript<br>45%</span></div>
+                        <div class="skill-circle" data-percent="80"><span>Java<br>80%</span></div>
+                        <div class="skill-circle" data-percent="70"><span>HTML<br>70%</span></div>
+                        <div class="skill-circle" data-percent="45"><span>CSS<br>45%</span></div>
+                        <div class="skill-circle" data-percent="60"><span>MySQL<br>60%</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 專案經歷 -->
+        <section id="experience">
+            <div class="container">
+                <h2>專案經歷</h2>
+                <div class="exp-cards">
+                    <article class="exp-card">
+                        <img src="image/project1.jpg" alt="車牌辨識系統專案">
+                        <div class="exp-content">
+                            <h4>車牌辨識系統</h4>
+                            <a href="files/project1.pdf" class="exp-download" download>車牌辨識</a>
+                            <a href="files/certificate of merit.pdf" class="exp-download" download>獎狀</a>
+                            <p>AI 車牌辨識與舉發系統:辨識核心採用 YOLOv8 並以台灣車牌資料訓練,前端介面與資料庫(全國舉發案件處理檔、智慧燈桿 Gateway)整合;透過正則格式檢查、信心分數閾值(例 0.9)與多次推理來提升辨識精度與穩定性,支援即時偵測與自動化流程,並以 DFD/ER 模型規劃整體架構。</p>
+                        </div>
+                    </article>
+
+                    <article class="exp-card">
+                        <img src="image/project2.png" alt="喜相逢AI婚禮平台專案">
+                        <div class="exp-content">
+                            <h4>喜相逢AI婚禮平台</h4>
+                            <a href="files/project2.pdf" class="exp-download" download>囍相逢</a>
+                            <a href="files/project2_proposal.pdf" class="exp-download" download>囍相逢_計劃書</a>
+                            <p>「囍相逢—AI 婚慶整合式服務系統」是一個一站式數位婚禮平台:前端表單+後端 API 串接大型語言模型,為每位賓客自動生成個人化請帖與文案,並以 n8n 自動排程寄送與回報開信/點擊。平台同時整合預約諮詢、婚禮規劃、攝影團隊匹配、佈置/穿搭指南與預算助手,協助婚顧完成數位轉型、提升效率與體驗。</p>
+                        </div>
+                    </article>
+
+                    <article class="exp-card">
+                        <img src="image/project3.png" alt="桃園市 AI 施工揚塵辨識系統專案">
+                        <div class="exp-content">
+                            <h4>桃園市 AI 施工揚塵辨識系統:動態自適應灑水策略管理與維運強化</h4>
+                            <a href="files/project3.pdf" class="exp-download" download>施工揚塵辨識系統</a>
+                            <a href="files/project3_proposal.pdf" class="exp-download" download>施工揚塵辨識系統_計劃書</a>
+                            <a href="files/project3_supplementary.pdf" class="exp-download" download>施工揚塵辨識系統_補充</a>
+                            <p>這是「桃園市 AI 施工揚塵辨識系統」。我們結合現場感測資料與 PM2.5 預測模型,設計「水量回歸+環境變因(風速、溫度、濕度)」的動態灑水建議,避免過度/不足灑水;並規劃可視化監控、巡檢提醒與閉環優化機制,提升抑塵與用水效率(對應 SDG 6、11)。目前已完成 PM2.5 預測,水量建議與視覺化模組持續完善中。</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>關於我</h3>
+                <p>中原大學資管系學生,對於程式開發與資訊科技充滿熱情。</p>
+            </div>
+            <div class="footer-section">
+                <h3>快速連結</h3>
+                <ul class="footer-links">
+                    <li><a href="#basic-info">個人基本資訊</a></li>
+                    <li><a href="#skills">個人專業與技能</a></li>
+                    <li><a href="#experience">專案經歷</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>聯絡方式</h3>
+                <div class="footer-social">
+                    <a href="mailto:050dkj@gmail.com">
+                        <img src="image/mail.png" alt="Email">
+                    </a>
+                    <a href="https://www.instagram.com/c.y_0115/" target="_blank" rel="noopener">
+                        <img src="image/instagram.png" alt="Instagram">
+                    </a>
+                    <a href="https://www.facebook.com/chen.jun.yu.188405" target="_blank" rel="noopener">
+                        <img src="image/facebook.png" alt="Facebook">
+                    </a>
+                    <a href="https://line.me/ti/p/8FZ4C_KZGB" target="_blank" rel="noopener">
+                        <img src="image/line.png" alt="Line">
+                    </a>
+                </div>
+                <p>電話: 0966-203-525</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 陳俊宇. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="skills.js"></script>
+</body>
+</html>
